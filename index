@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wot</title>
+</head>
+
+<body style="text-align: center;">
+    <h1>Objednam to, co mi chutna</h1>
+
+    <form action="/action_page.php">
+        <fieldset>
+            <label for="krestni">Krestni Jmeno:</label><br>
+            <input type="text" id="krestni" name="krestni"><br>
+            <label for="Prijmeni">Prijmeni:</label><br>
+            <input type="text" id="Prijmeni" name="Prijmeni"><br><br>
+        </fieldset>
+        <h4>Menu</h4>
+        <p id="Menu">
+            <select id="jidlo" name="jidlo">
+                <option id="Pizza">Pizza</option>
+                <option id="Burger">Burger</option>
+                <option id="Salat">Salat</option>
+            </select> <br> <br>
+        </p>
+        <h4>Velikost</h4>
+
+        <input type="radio" id="maly" name="Velikost" value="">
+        <label for="Maly">Maly</label><br>
+        <input type="radio" id="stredni" name="Velikost" value="">
+        <label for="Stredni">Stredni</label><br>
+        <input type="radio" id="velky" name="Velikost" value="">
+        <label for="Velky">Velky</label>
+
+        <h4>Příloha</h4>
+
+        <input type="checkbox">Sýr<br>
+        <input type="checkbox">Slanina<br>
+        <input type="checkbox">Omáčka<br><br>
+
+        <input type="number"> <br>Pocet kusu <br><br>
+
+        <h4>Doprava</h4>
+
+        <input type="checkbox">Osobní odběr<br>
+        <input type="checkbox">Rozvoz<br><br>
+
+        <button>Spocitat cenu</button>
+    </form>
+
+    <script>
+        let maly = document.getElementById("maly");
+
+
+
+        let stredni = document.getElementById("strední")
+
+
+
+        let velky = document.getElementById("velky");
+
+    </script>
+</body>
+
+</html>
